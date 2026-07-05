@@ -1,0 +1,80 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color:khaki;
+}
+
+nav img{
+height: 55px;
+width: 75px;
+margin-top: 8px;
+margin-left: -0.1px;
+}
+
+.navlinks li{
+    display: inline-flex;
+    padding: 0px;
+     margin-left:7%;
+    font-size: medium;
+}   
+
+nav a{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    padding-bottom: 8%;
+    margin: 8px;
+}
+.header{
+    background-image: url(Your\ paragraph\ text.png);
+    background-size: cover;
+    min-height: 125vh;
+    background-position: center;
+    position: relative;
+}
+
+.welcome p{
+    color: rgb(9, 72, 232);
+    font-size:x-large ;
+    text-align: justify;
+    padding: 3%;
+}
+ table{
+     width:50% ;
+     height: 60%;
+     text-align: center;
+     background-color:rgb(0, 68, 100) ;
+     color: rgb(255, 255, 255); 
+    }
+    
+footer{
+color: #000;
+text-align: center;
+font-size: larger;
+padding: 7%;
+font-weight: bold;
+}
+
+
+h2{
+    text-align: center;
+    padding-top: 5%;
+    padding-bottom: 3%;
+}
+
+form{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    justify-self: center;
+    padding-bottom: 10%;
+    padding-top: 20px;
+    font-weight: bolder;
+    font-size: xx-large;
+    color:blue;
+}
+
+input{
+    text-align: center;
+}
